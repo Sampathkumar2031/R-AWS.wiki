@@ -34,11 +34,9 @@ Profile-1
 
 ![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/profile%201.PNG)
 
+Profile-2
 
---Sundar Pichai Profile
-
-
-image
+![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/profile2.PNG)
 
 
 S3 Bucket and Code to implement images from bucket:
