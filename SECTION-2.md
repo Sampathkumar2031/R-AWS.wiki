@@ -22,11 +22,11 @@ sudo docker pull sampathkumar2031/aws
 
 sudo docker run -dp 3000:3000 sampathkumar2031/aws
 
-image
+![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/sudo%20run.PNG)
 
 
 5. Navigate to 54.183.42.176:3000/user/index to display all user's
-image
+
 
 
 6. Click on Users to Display each individual profile.
