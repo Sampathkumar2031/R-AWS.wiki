@@ -23,11 +23,6 @@ docker run -dp 3000:3000 r_aws
 
 4. Push the image to docker-hub by following commands.
 
-docker tag r_aws SVANAJAVAKA/r-aws
-
-docker commit "72712e043adc" "SVANAJAVA"/r-aws
-
-docker push "SVANAJAVA"/r-aws
 
 ![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/push%20to%20hub.png)
 
