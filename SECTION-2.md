@@ -25,7 +25,7 @@ sudo docker run -dp 3000:3000 sampathkumar2031/aws
 ![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/sudo%20run.PNG)
 
 
-5. Navigate to 54.183.42.176:3000/user/index to display all user's
+5. Navigate to 54.144.80.233:3000/user/index to display all user's
 
 ![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/WhatsApp%20Image%202022-03-01%20at%203.04.33%20AM.jpeg)
 
