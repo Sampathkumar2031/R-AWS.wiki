@@ -14,14 +14,13 @@ Application is deployed on Aws using EC2 instance and user's images are uploaded
 
 3. Pull image from docker-hub into ec2 instance using command
 
-sudo docker pull kbyrosu/r-aws
+sudo docker pull sampathkumar2031/aws
 
-
-images
+![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/docker%20pull.PNG)
 
 4. Run Docker image using the command.
 
-sudo docker run -dp 3000:3000 kbyrosu/r-aws
+sudo docker run -dp 3000:3000 sampathkumar2031/aws
 
 image
 
