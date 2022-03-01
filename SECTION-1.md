@@ -17,7 +17,7 @@ docker build -t r_aws.
 docker run -dp 3000:3000 r_aws
 
 
-IMAGE
+image
 
 
 
