@@ -10,7 +10,7 @@ Application is deployed on Aws using EC2 instance and user's images are uploaded
 2. Connect to the instance using Putty
 
 
-
+![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/putty.PNG)
 
 3. Pull image from docker-hub into ec2 instance using command
 
