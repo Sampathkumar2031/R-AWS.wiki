@@ -17,7 +17,7 @@ docker build -t r_aws.
 docker run -dp 3000:3000 r_aws
 
 
-image
+![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/docker%20build%20and%20run.PNG)
 
 
 
