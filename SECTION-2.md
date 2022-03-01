@@ -30,9 +30,9 @@ sudo docker run -dp 3000:3000 sampathkumar2031/aws
 ![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/WhatsApp%20Image%202022-03-01%20at%203.04.33%20AM.jpeg)
 
 6. Click on Users to Display each individual profile.
+Profile-1
 
---Elon Musk Profile
-image
+![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/profile%201.PNG)
 
 
 --Sundar Pichai Profile
