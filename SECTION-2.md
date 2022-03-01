@@ -40,6 +40,6 @@ Profile-2
 
 
 S3 Bucket and Code to implement images from bucket:
-
+![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/Screenshot%20(219).png)
 
 
