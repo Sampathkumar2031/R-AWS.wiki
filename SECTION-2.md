@@ -1,1 +1,48 @@
 # DEMONSTRATION OF APPLICATION
+
+
+Application is deployed on Aws using EC2 instance and user's images are uploaded to S3 bucket.
+
+1. Create ec2 instance using AWS console-
+
+Image
+
+2. Connect to the instance using Putty
+
+image
+
+
+3. Pull image from docker-hub into ec2 instance using command
+
+sudo docker pull kbyrosu/r-aws
+
+
+images
+
+4. Run Docker image using the command.
+
+sudo docker run -dp 3000:3000 kbyrosu/r-aws
+
+image
+
+
+5. Navigate to 54.183.42.176:3000/user/index to display all user's
+image
+
+
+6. Click on Users to Display each individual profile.
+
+--Elon Musk Profile
+image
+
+
+--Sundar Pichai Profile
+
+
+image
+
+
+S3 Bucket and Code to implement images from bucket:
+
+
+
