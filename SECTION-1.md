@@ -29,7 +29,7 @@ docker commit "72712e043adc" "SVANAJAVA"/r-aws
 
 docker push "SVANAJAVA"/r-aws
 
-IMAGE
+![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/push%20to%20hub.png)
 
 
 
