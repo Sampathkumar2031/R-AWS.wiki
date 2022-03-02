@@ -12,6 +12,8 @@ Right-click on that address item, and select Associate elastic Ip address.
 
 So now the instance can be chosen to set up it with IP address.
 
+![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/elastic%20ip%20address.png)
+
 
 
 Now you can stop/restart the instance at any time without changing our public IP address.
