@@ -6,7 +6,7 @@ To create images--
 
 Right click on EC2 instanceID -> select Image and Template-> Create Image. 
 
-
+![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/EC2%20Image%20create.jpeg)
 
 Note, during this process EC2 instance is going to be shut down.
 
