@@ -4,7 +4,7 @@ By using Elastic IP
 
 Go to EC2 console, Press on the Elastic IPs. And press Allocate elastic Ip addresses.
 
-
+![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/elastic%20ip.png)
 
 
 
