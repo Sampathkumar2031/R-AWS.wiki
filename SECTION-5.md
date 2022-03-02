@@ -1,4 +1,4 @@
-# SPECIAL ISSUE-1
+# what happens when an instance stops running?
 
 Using AMI we can prevent re-setup for our environment and data.
 
