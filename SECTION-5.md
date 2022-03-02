@@ -14,6 +14,8 @@ After a few minutes, your AMI is prepared to place it into use. Click on “Imag
 
 You can see your just created AMI is there.
 
+![](https://github.com/Sampathkumar2031/R-AWS/blob/main/wiki%20images/EC2%20Image%20create.jpeg)
+
 
 
 Click on "Launch" to launch a new instance with the AMI. This instance can be added to the existing security group. Now we can access this instance through the ssh terminal after a few minutes setting up the instance.
