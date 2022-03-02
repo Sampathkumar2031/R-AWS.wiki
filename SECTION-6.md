@@ -1,4 +1,4 @@
-# SPECIAL ISSUE-2
+# what happens when reboot instance& what can you do?
 
 By using Elastic IP
 
