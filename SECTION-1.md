@@ -4,6 +4,8 @@ A.Intro to Project: This is simple Ruby on Rails project to create an applicatio
 
 B.how to deploy such an application to AWS EC2. You will also set up an S3 bucket and store your photo files there which are then referenced inside your database entries appropriately.
 
+[PROJECT DEMONISTRATION YOUTUBE VIDEO](https://www.youtube.com/watch?v=3qEZQrFXctw)
+
 **Docker**: Docker is an open-source containerization platform. It enables developers to package applications into containers—standardized executable components combining application source code with the operating system (OS) libraries and dependencies required to run that code in any environment. Steps to create Docker images:
 
 1. Create Dockerfile that builds a Docker image. The image contains all the dependencies that the application requires.
